@@ -1,3 +1,3 @@
 Welcome to the jack-compiler-golang wiki!
 
-Hello all
+Hello This is an update to the wiki!
